@@ -2,6 +2,7 @@ import Container from 'react-bootstrap/Container'
 import yugiohcard from '../assets/yugioh.png'
 import VicubeCard from '../assets/Website.png'
 import PetCard from '../assets/Petcare.png'
+import PawsCard from '../assets/Paws.png'
 // import yugiohcard from '../assets/yugioh.png'
 import PortfolioCards from './PortfolioCards'
 import Row from 'react-bootstrap/Row'
@@ -15,7 +16,7 @@ function Portfolios() {
     {
       id: 1,
       title: 'AR Yu-Gi-Oh Game',
-      description: 'A Multiplayer Augmented Reality(AR) game inspired by the animated series and popular TCG Yu-Gi-Oh! .',
+      description: 'A Multiplayer Augmented Reality(AR) game inspired by the animated series and popular TCG Yu-Gi-Oh!. Implemented using Unity, Vuforia SDK, Wit.ai Speech recognition and C# programming language.',
       image: yugiohcard,
       link: 'https://www.youtube.com/watch?v=P5nIQTYs0cY'
     },
@@ -23,7 +24,7 @@ function Portfolios() {
     {
       id: 2,
       title: 'Vicube Publication Management System',
-      description: ' full-stack publication management web system with secure login, email verification, CRUD operations, filtering, and chart visualization using HTML, CSS, JavaScript, PHP, SQL.',
+      description: ' full-stack publication management web system with secure login, email verification, CRUD operations, filtering, and chart visualization using HTML, CSS, JavaScript, PHP, and SQL.',
       image: VicubeCard,
       link: 'https://www.youtube.com/watch?v=WUHv6kfKmWQ'
     },
@@ -38,10 +39,18 @@ function Portfolios() {
 
     {
       id: 4,
-      title: 'Yu-Gi-Oh Card Search',
-      description: 'A web application that allows users to search for Yu-Gi-Oh cards using the Yu-Gi-Oh API. Users can view card details, images, and add cards to their favorites list.',
-      image: yugiohcard,
-      link: 'https://www.youtube.com/watch?v=P5nIQTYs0cY'
+      title: 'Paws web app',
+      description: (
+        <>
+          A web application like tinder but for cats! Users can swipe through different cats looking for ones they like by swiping in the appropriate direction. Built using React with API integration from{' '}
+          <a href='https://cataas.com' target='_blank' rel='noopener noreferrer'>
+            CataaS.com
+          </a>
+          .
+        </>
+      ),
+      image: PawsCard,
+      link: 'https://amr-7.github.io/Paws-app/'
     }
   ]
   return (

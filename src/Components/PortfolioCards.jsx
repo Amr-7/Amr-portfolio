@@ -34,7 +34,7 @@ function PortfolioCards({ image, title, description, link}) {
         <Card.Title>{title}</Card.Title>
         <Collapse in={expanded}>
           <div id="example-collapse-text">
-        <Card.Text>{description}</Card.Text>
+        <Card.Text><p>{description}</p></Card.Text>
           </div>
         </Collapse>
       </Card.Body>
